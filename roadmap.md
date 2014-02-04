@@ -61,3 +61,10 @@ We'll want to have representations of:
 - Ensembl
 - EMBL
 - NCBI
+- SRA
+
+## datasets
+
+- genome sequences
+- genome annotations
+- gene ontologies
