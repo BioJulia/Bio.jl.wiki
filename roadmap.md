@@ -32,7 +32,7 @@ Loads more at http://www.bioperl.org/wiki/HOWTO:SeqIO, but many of these are ant
 
 also database connectors, for e.g. BioSQL
 
-### datastructures
+## datastructures
 
 We'll want to have representations of:
 
@@ -42,7 +42,7 @@ We'll want to have representations of:
 - graph-derivative structures like phylogenetic trees, genetic networks and biochemical pathways
 - probabilistic models of sequences (e.g. motifs - perhaps this isn't a high priority)
 
-### tool wrappers
+## tool wrappers
 
 - BLAST
 - Blat
@@ -55,7 +55,7 @@ We'll want to have representations of:
 - signalP/targetP
 - assemblers: velvet/oases, trinity, soapdenovo
 
-### service APIs
+## service APIs
 
 - BioMart
 - Ensembl
