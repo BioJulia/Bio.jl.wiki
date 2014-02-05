@@ -1,9 +1,9 @@
 ## Key tasks
 
-[] recruit core developer team
-[] agree on project organisation
-[] review existing bio-related packages for possible inclusion or adaptation
-[] agree list of core features
+- [ ] recruit core developer team
+- [ ] agree on project organisation
+- [ ] review existing bio-related packages for possible inclusion or adaptation
+- [ ] agree list of core features
 
 ## Core features
 ### IO
