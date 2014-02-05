@@ -1,6 +1,14 @@
-## IO
+## Key tasks
 
-### sequence formats
+[] recruit core developer team
+[] agree on project organisation
+[] review existing bio-related packages for possible inclusion or adaptation
+[] agree list of core features
+
+## Core features
+### IO
+
+#### sequence formats
 
 - FASTA
 - FASTQ
@@ -9,13 +17,13 @@
 
 Loads more at http://www.bioperl.org/wiki/HOWTO:SeqIO, but many of these are antiquated formats. I think we should prioritise by popularity. The sooner BioJulia is useful the better for the community.
 
-### annotation formats
+#### annotation formats
 
 - GFF & GTF (this is messy in most languages - it would be great if we could cleanly handle all the quirks)
 - BED
 - VCF
 
-### alignment formats
+#### alignment formats
 
 - BLAST (tabular/long form)
 - MultiFASTA aligned
@@ -24,7 +32,7 @@ Loads more at http://www.bioperl.org/wiki/HOWTO:SeqIO, but many of these are ant
 - Phylip
 - PFAM
 
-### tree formats
+#### tree formats
 
 - Newick (can be ported from Phylogenetics.jl)
 - Nexus
@@ -32,7 +40,7 @@ Loads more at http://www.bioperl.org/wiki/HOWTO:SeqIO, but many of these are ant
 
 also database connectors, for e.g. BioSQL
 
-## datastructures
+### datastructures
 
 We'll want to have representations of:
 
@@ -42,7 +50,7 @@ We'll want to have representations of:
 - graph-derivative structures like phylogenetic trees, genetic networks and biochemical pathways
 - probabilistic models of sequences (e.g. motifs - perhaps this isn't a high priority)
 
-## tool wrappers
+### tool wrappers
 
 - BLAST
 - Blat
@@ -55,7 +63,7 @@ We'll want to have representations of:
 - signalP/targetP
 - assemblers: velvet/oases, trinity, soapdenovo
 
-## service APIs
+### service APIs
 
 - BioMart
 - Ensembl
@@ -63,7 +71,7 @@ We'll want to have representations of:
 - NCBI
 - SRA
 
-## datasets
+### datasets
 
 - genome sequences
 - genome annotations
