@@ -1,5 +1,7 @@
 ### IO
 
+We are planning to explore using ragel to generate parsers for as many file types as possible (see [this thread](https://groups.google.com/forum/#!topic/julia-dev/ztaWH5A0hT4/discussion)). Writers will still need to be written manually.
+
 #### sequence formats
 
 - FASTA
