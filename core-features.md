@@ -44,6 +44,8 @@ We'll want to have representations of:
 - graph-derivative structures like phylogenetic trees, genetic networks and biochemical pathways
 - probabilistic models of sequences (e.g. motifs - perhaps this isn't a high priority)
 
+Having a solid interval tree implementation would enable a lot of common operations on genome annotations: counting, intersecting, extending, etc. We should also look at what parts of Diego's BioSeq.jl we can incorporate. We'll have to extend those sequence representations to attach metadata to sequences, but that shouldn't be too hard.
+
 ### tool wrappers
 
 - BLAST
