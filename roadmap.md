@@ -1,6 +1,6 @@
 ## What's coming in BioJulia?
 
-BioJulia will consist of a core package of all the basic tools needed to be productive biological data analysis along with an ecosystem of packages performing more specialised functions.
+BioJulia will consist of a [core package](core features) of all the basic tools needed to be productive biological data analysis along with an ecosystem of packages performing more specialised functions.
 
 We will adhere to some basic principles:
 
