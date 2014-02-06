@@ -1,4 +1,3 @@
-## Core features
 ### IO
 
 #### sequence formats
