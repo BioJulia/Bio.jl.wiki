@@ -12,7 +12,7 @@ We will adhere to some basic principles:
 
 ### where X is the core library
 
-We're starting work on this now. No eta yet, but as we lay down the foundations we'll be able to make a projection.
+We're starting work on this now (January 2014). No eta yet, but as we lay down the foundations we'll be able to make a projection.
 
 ### where X is the package system
 
