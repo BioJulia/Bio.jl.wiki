@@ -2,7 +2,7 @@
 
 We are planning to explore using ragel to generate parsers for as many file types as possible (see [this thread](https://groups.google.com/forum/#!topic/julia-dev/ztaWH5A0hT4/discussion)). Writers will still need to be written manually.
 
-#### sequence formats
+#### Sequence formats
 
 - FASTA
 - FASTQ
@@ -11,13 +11,13 @@ We are planning to explore using ragel to generate parsers for as many file type
 
 Loads more at http://www.bioperl.org/wiki/HOWTO:SeqIO, but many of these are antiquated formats. I think we should prioritise by popularity. The sooner BioJulia is useful the better for the community.
 
-#### annotation formats
+#### Annotation formats
 
 - GFF & GTF (this is messy in most languages - it would be great if we could cleanly handle all the quirks)
 - BED
 - VCF
 
-#### alignment formats
+#### Alignment formats
 
 - BLAST (tabular/long form)
 - MultiFASTA aligned
@@ -26,7 +26,7 @@ Loads more at http://www.bioperl.org/wiki/HOWTO:SeqIO, but many of these are ant
 - Phylip
 - PFAM
 
-#### tree formats
+#### Tree formats
 
 - Newick (can be ported from Phylogenetics.jl)
 - Nexus
@@ -34,7 +34,7 @@ Loads more at http://www.bioperl.org/wiki/HOWTO:SeqIO, but many of these are ant
 
 also database connectors, for e.g. BioSQL
 
-### datastructures
+### Datastructures
 
 We'll want to have representations of:
 
@@ -46,7 +46,7 @@ We'll want to have representations of:
 
 Having a solid interval tree implementation would enable a lot of common operations on genome annotations: counting, intersecting, extending, etc. We should also look at what parts of Diego's BioSeq.jl we can incorporate. We'll have to extend those sequence representations to attach metadata to sequences, but that shouldn't be too hard.
 
-### tool wrappers
+### Tool wrappers
 
 - BLAST
 - Blat
@@ -59,7 +59,7 @@ Having a solid interval tree implementation would enable a lot of common operati
 - signalP/targetP
 - assemblers: velvet/oases, trinity, soapdenovo
 
-### service APIs
+### Service APIs
 
 - BioMart
 - Ensembl
@@ -67,7 +67,7 @@ Having a solid interval tree implementation would enable a lot of common operati
 - NCBI
 - SRA
 
-### datasets
+### Datasets
 
 - genome sequences
 - genome annotations
